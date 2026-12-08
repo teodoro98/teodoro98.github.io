@@ -42,4 +42,16 @@
   <url>
     <loc>https://teodoro98.github.io/analisi/nvidia-huang-2026-11/</loc>
   </url>
+  <url>
+    <loc>https://teodoro98.github.io/analisi/reinvent-2026-12/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://teodoro98.github.io/analisi/reinvent-2026-12/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teodoro98.github.io/en/analysis/reinvent-2026-12/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teodoro98.github.io/analisi/reinvent-2026-12/"/>
+  </url>
+  <url>
+    <loc>https://teodoro98.github.io/en/analysis/reinvent-2026-12/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://teodoro98.github.io/analisi/reinvent-2026-12/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://teodoro98.github.io/en/analysis/reinvent-2026-12/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://teodoro98.github.io/analisi/reinvent-2026-12/"/>
+  </url>
 </urlset>
